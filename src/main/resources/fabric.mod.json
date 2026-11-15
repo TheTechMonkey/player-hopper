@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "player_hopper",
+  "version": "${version}",
+  "name": "Player Hopper",
+  "description": "A hopper that unloads nearby players while leaving their hotbars and equipment untouched.",
+  "authors": ["TechMonkey"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.techmonkey.playerhopper.PlayerHopper"]
+  },
+  "mixins": ["player_hopper.mixins.json"],
+  "depends": {
+    "minecraft": "26.3",
+    "fabricloader": ">=0.19.5",
+    "fabric-api": ">=0.161.0+26.3",
+    "java": ">=25"
+  }
+}

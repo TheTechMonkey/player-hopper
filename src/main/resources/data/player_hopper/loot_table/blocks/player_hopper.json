@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "player_hopper:player_hopper"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "player_hopper:blocks/player_hopper"
+}

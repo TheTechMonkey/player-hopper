@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.techmonkey.playerhopper.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["BlockDisplayAccessor"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

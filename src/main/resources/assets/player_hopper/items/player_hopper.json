@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "player_hopper:item/player_hopper"
+  }
+}

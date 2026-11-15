@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "disguised=false,facing=down": { "model": "player_hopper:block/player_hopper" },
+    "disguised=false,facing=east": { "model": "player_hopper:block/player_hopper_side", "y": 90 },
+    "disguised=false,facing=north": { "model": "player_hopper:block/player_hopper_side" },
+    "disguised=false,facing=south": { "model": "player_hopper:block/player_hopper_side", "y": 180 },
+    "disguised=false,facing=west": { "model": "player_hopper:block/player_hopper_side", "y": 270 },
+    "disguised=true": { "model": "player_hopper:block/empty" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    " H "
+  ],
+  "key": {
+    "F": "minecraft:fishing_rod",
+    "H": "minecraft:hopper"
+  },
+  "result": {
+    "id": "player_hopper:player_hopper"
+  }
+}
