@@ -15,7 +15,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -37,7 +37,7 @@ public final class PlayerHopper implements ModInitializer {
                     .setId(BLOCK_KEY)
                     .mapColor(MapColor.METAL)
                     .strength(3.0F, 4.8F)
-                    .sound(SoundType.METAL)
+                    .sound(BlockSoundSets.METAL)
                     .requiresCorrectToolForDrops()
                     .noOcclusion())
     );
